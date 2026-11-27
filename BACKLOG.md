@@ -26,3 +26,15 @@ Status legend: `TODO` · `IN PROGRESS` · `BLOCKED` · `DONE` · `DEFERRED`.
 sign that nothing is added).
 
 **Verified (2026-11-16).** capella-ta-test 6: `TestLoadXXDocuments` red as before phase 3 (`CAPELLA-D-1`), the others green; ECJ compiles capella-ta. No new test.
+
+## Scope
+
+### CAPELLA-F-2 — Specialize the scaffold to Capella models, or drop the adapter  ·  `TODO`
+
+**GitHub:** [openflexo-team/openflexo-capella#3](https://github.com/openflexo-team/openflexo-capella/issues/3)
+
+**Problem.** The adapter is still the unspecialized XX template: its classes, inspectors and icons are named `XX…`, its resources
+are lines of a text file, and its model slot is commented out, so no model slot is active.
+
+**Options.** Specialize it to the Capella format (EMF-based models, Sirius diagrams), or drop it from the platform. Comes from
+T-CAPELLA-1 of the former `TA-BACKLOG.md` of openflexo-technology-adapters.
